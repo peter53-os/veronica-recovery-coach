@@ -155,6 +155,22 @@ section.alt{background:var(--surface-warm);border-top:1px solid var(--line);bord
 .checklist li{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .checklist li span:first-child{width:28px;height:28px;border-radius:50%;background:var(--bg-2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-weight:700}
 
+/* class calendar */
+.calendar-panel{margin-top:20px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:26px}
+.calendar-panel h3{font-size:24px;margin-bottom:6px}
+.calendar-panel>p{color:var(--ink-soft);margin:0 0 18px}
+.calendar-grid{display:grid;gap:12px}
+@media(min-width:700px){.calendar-grid{grid-template-columns:repeat(4,1fr)}}
+.cal-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg);text-align:center}
+.cal-card .cal-month{background:var(--pine);color:#FFF6E0;font-family:"Lora",serif;font-weight:700;font-size:20px;padding:10px 8px}
+@media (prefers-color-scheme: dark){.cal-card .cal-month{background:#122A23}}
+.cal-card .cal-body{padding:16px 10px}
+.cal-card .cal-when{font-weight:700;font-size:18px;line-height:1.3}
+.cal-card .cal-note{color:var(--ink-soft);font-size:15px;margin-top:4px}
+.cal-card.next{border:2px solid var(--amber)}
+.cal-card.next .cal-month{background:var(--amber);color:#2A1800}
+.cal-badge{display:inline-block;background:var(--amber);color:#2A1800;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+
 /* steps */
 .steps{display:grid;gap:16px;counter-reset:step}
 @media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
@@ -309,7 +325,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <div class="info-card" aria-label="Class details">
           <h3>Class details</h3>
           <dl style="margin:0">
-            <div class="detail-row"><dt>When</dt><dd>Every three months<br><span class="placeholder">[ Next date to add ]</span></dd></div>
+            <div class="detail-row"><dt>When</dt><dd>Every three months, starting the first weekend of February<br><span class="placeholder">[ Next date to add ]</span></dd></div>
             <div class="detail-row"><dt>Where</dt><dd>Virtual — online<br><span class="placeholder">[ How to join / link info to add ]</span></dd></div>
             <div class="detail-row"><dt>Who it's for</dt><dd>People who want to become recovery coaches</dd></div>
             <div class="detail-row"><dt>Certification</dt><dd><span class="placeholder">[ Which certification(s) &amp; requirements — to confirm ]</span></dd></div>
@@ -317,6 +333,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
             <div class="detail-row"><dt>How to save a spot</dt><dd><span class="placeholder">[ Sign-up steps to add ]</span></dd></div>
           </dl>
           <a class="btn btn-primary" href="#contact" style="width:100%;margin-top:20px">Ask about the next class</a>
+        </div>
+      </div>
+      <div class="calendar-panel" aria-label="Class calendar">
+        <h3>Class calendar</h3>
+        <p>Classes run every three months, starting the first weekend of February. Exact dates for each class are confirmed by Veronica — reach out to save a spot in the next one.</p>
+        <div class="calendar-grid">
+          <div class="cal-card next">
+            <div class="cal-month">February</div>
+            <div class="cal-body"><span class="cal-badge">Starts here</span><div class="cal-when">First weekend</div><div class="cal-note">Virtual class</div></div>
+          </div>
+          <div class="cal-card">
+            <div class="cal-month">May</div>
+            <div class="cal-body"><div class="cal-when">First weekend</div><div class="cal-note">Virtual class</div></div>
+          </div>
+          <div class="cal-card">
+            <div class="cal-month">August</div>
+            <div class="cal-body"><div class="cal-when">First weekend</div><div class="cal-note">Virtual class</div></div>
+          </div>
+          <div class="cal-card">
+            <div class="cal-month">November</div>
+            <div class="cal-body"><div class="cal-when">First weekend</div><div class="cal-note">Virtual class</div></div>
+          </div>
         </div>
       </div>
     </div>
@@ -350,7 +388,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <details class="faq"><summary>What's the difference between a recovery coach and a counselor or sponsor?</summary><p><span class="placeholder">[ Veronica's answer to add ]</span> In general, a recovery coach offers peer support and practical help for everyday life in recovery — they don't provide therapy or medical care. Veronica's role is training people to become recovery coaches; she does not offer one-on-one coaching or support appointments.</p></details>
         <details class="faq"><summary>Do I need experience to take the training class?</summary><p><span class="placeholder">[ Requirements to confirm — any lived experience, age, or background requirements ]</span></p></details>
         <details class="faq"><summary>What certification will I get, and can I work in an addiction center after?</summary><p>Veronica's classes go over the recovery coach certifications for people who want to work in addiction centers. <span class="placeholder">[ Exact certification name, hours, and next steps — to confirm with Veronica ]</span></p></details>
-        <details class="faq"><summary>When is the next class, and how much does it cost?</summary><p>Classes are virtual and run every three months. <span class="placeholder">[ Next date and price to add as soon as Veronica sets them ]</span></p></details>
+        <details class="faq"><summary>When is the next class, and how much does it cost?</summary><p>Classes are virtual and run every three months, starting the first weekend of February (then May, August, and November). <span class="placeholder">[ Next date and price to add as soon as Veronica sets them ]</span></p></details>
         <details class="faq"><summary>Where are the classes held?</summary><p>The training classes are virtual, so you join online from wherever you are.</p></details>
         <details class="faq"><summary>How do I get started?</summary><p>Just reach out in the contact section below. <span class="placeholder">[ Veronica's preferred way to be contacted to confirm ]</span></p></details>
       </div>
