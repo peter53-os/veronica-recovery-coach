@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:,">
-<title>Veronica Hetler CCAR Recovery Coach Class | Draft</title>
+<title>Veronica Hetler CCAR Recovery Coach Class</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
@@ -218,7 +218,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 </head>
 <body>
 
-<div class="draft-bar">Draft preview <span>— for Cody &amp; Veronica to review together · not live yet · details in [brackets] still need her words</span></div>
 
 <header class="site">
   <div class="wrap header-inner">
@@ -401,28 +400,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     </div>
   </section>
 
-  <!-- WHAT WE STILL NEED -->
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="need-panel">
-        <div class="label" style="color:#F2B14E">For Cody &amp; Veronica — draft checklist</div>
-        <h2>What we still need from Veronica to finish this site</h2>
-        <p>Everything below is a placeholder right now on purpose. Go through the questionnaire together, check these off, and this draft becomes the real site — no guessing, only her real info.</p>
-        <div class="need-grid">
-          <div class="need-item"><span>☐</span><span><b>Her story, in her approved wording</b><span>We have the basics — lived experience, master's degree, many years in addiction, now helping others — she'll approve how it's told</span></span></div>
-          <div class="need-item"><span>☑</span><span><b>A photo she likes</b><span>Added to the About section</span></span></div>
-          <div class="need-item"><span>☐</span><span><b>Degree details</b><span>Degree field/school if she wants them listed</span></span></div>
-          <div class="need-item"><span>☑</span><span><b>CEUs</b><span>30 CEUs / 30 contact hours added to the site</span></span></div>
-          <div class="need-item"><span>☐</span><span><b>Certification details</b><span>Which certification(s) and requirements</span></span></div>
-          <div class="need-item"><span>☐</span><span><b>Next class date &amp; sign-up</b><span>Classes are virtual, every three months — need the next date and how to join</span></span></div>
-          <div class="need-item"><span>☐</span><span><b>Class price</b><span>For the training class — or if she prefers “ask me”</span></span></div>
-          <div class="need-item"><span>☐</span><span><b>How to contact her</b><span>Phone, email, or form — whichever she prefers</span></span></div>
-          <div class="need-item"><span>☐</span><span><b>Who can take the class</b><span>Any location, age, or background requirements for students</span></span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- CONTACT -->
   <section id="contact" class="alt" style="border-bottom:0">
     <div class="wrap">
@@ -436,13 +413,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
           <div class="contact-row"><small>Phone</small>269-921-5418</div>
           <div class="contact-row"><small>Email</small>ronnie022771@gmail.com</div>
           <div class="contact-row"><small>Classes</small><span>Virtual — online, every three months</span></div>
-          <div class="contact-row"><small>Best times to reach out</small><span class="placeholder">[ Days / times to add ]</span></div>
           <p style="font-size:15px;color:var(--ink-soft);margin-bottom:0">If you're in crisis right now, please call or text <strong>988</strong> (Suicide and Crisis Lifeline) — free, 24/7 in the US.</p>
         </div>
         <div class="contact-card">
           <h3 style="font-size:24px;margin-bottom:6px">Contact Veronica about a class</h3>
-          <p style="color:var(--ink-soft);margin:0 0 18px;font-size:16px">Tell Veronica who you are and what class information you need. In this draft the form isn't connected yet — it will send to her once she picks how she wants to be contacted.</p>
-          <form class="mock" onsubmit="event.preventDefault();document.getElementById('formMsg').style.display='block';return false;">
+          <p style="color:var(--ink-soft);margin:0 0 18px;font-size:16px">Tell Veronica who you are and what class information you need. Hitting send opens an email to Veronica with your message filled in — just press send in your email app.</p>
+          <form class="mock" onsubmit="event.preventDefault();var n=document.getElementById('f-name').value,c=document.getElementById('f-phone').value,i=document.getElementById('f-interest').value,m=document.getElementById('f-msg').value;var body='Name: '+n+'\nReply to: '+c+'\nInterested in: '+i+'\n\n'+m;window.location.href='mailto:ronnie022771@gmail.com?subject='+encodeURIComponent('Class inquiry — Veronica Hetler CCAR Recovery Coach Class')+'&body='+encodeURIComponent(body);document.getElementById('formMsg').style.display='block';return false;">
             <div><label for="f-name">Your name</label><input id="f-name" type="text" placeholder="Your name" autocomplete="name"></div>
             <div><label for="f-phone">Phone or email — how should Veronica reply?</label><input id="f-phone" type="text" placeholder="Phone or email"></div>
             <div><label for="f-interest">What class information do you need?</label>
@@ -454,8 +430,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
               </select>
             </div>
             <div><label for="f-msg">Anything Veronica should know about your goals?</label><textarea id="f-msg" placeholder="For example: where you hope to work, or what certification you are aiming for."></textarea></div>
-            <div class="form-note" id="formMsg" style="display:none">✓ This is a draft, so this message didn't go anywhere yet. Once Veronica picks how she wants to be contacted, this form will send straight to her.</div>
-            <button class="btn btn-amber" type="submit" style="width:100%">Send class inquiry (draft — not connected yet)</button>
+            <div class="form-note" id="formMsg" style="display:none">✓ Your email app should open with the message ready — press send there and it goes straight to Veronica.</div>
+            <button class="btn btn-amber" type="submit" style="width:100%">Send class inquiry</button>
           </form>
         </div>
       </div>
@@ -466,7 +442,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 <footer>
   <div class="wrap">
     <span><strong style="color:var(--ink)">Veronica Hetler</strong> — CCAR Recovery Coach Class</span>
-    <span>Draft site by Pine &amp; Porch Web Co. · Not live yet · Placeholders will be replaced with Veronica's real details</span>
+    <span>Site by Pine &amp; Porch Web Co.</span>
   </div>
 </footer>
 
